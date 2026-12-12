@@ -3,19 +3,19 @@
     "schema": 1,
     "product": "SBD_SUITE",
     "channel": "stable",
-    "published_at": 1797047941,
-    "expires_at": 1828583941,
+    "published_at": 1797064704,
+    "expires_at": 1828600704,
     "versions": {
-      "rip": "4.0.7",
-      "color_sep": "2.3.6"
+      "rip": "4.0.11",
+      "color_sep": "2.3.10"
     },
-    "release_notes": "First official SBD Suite release",
+    "release_notes": "Python 3.10 Contact Module and Build Fix",
     "installer": {
-      "filename": "SBD_SUITE_SETUP_4_0_7.exe",
-      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v4.0.7/SBD_SUITE_SETUP_4_0_7.exe",
-      "sha256": "96114656f8e6e170e0535a058035fabcc134d18546c82f551dbc626d33967334",
-      "size": 230606940
+      "filename": "SBD_SUITE_SETUP_4_0_11.exe",
+      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v4.0.11/SBD_SUITE_SETUP_4_0_11.exe",
+      "sha256": "d740850d05f55fc5d3c78a0c28b10de37f76d3e80750c94066cd642c6ce25f8a",
+      "size": 230630550
     }
   },
-  "signature": "GkTo4DswPoenpi6r3jqPGgmPZdlKL0fRQbSFOS5GNJ-pgm9ry5rju0YR_-DfurG3viQmmZPza-OMQUPF9w_9rTWcESvRXDNqHVZkPRtEqaJV9rGu7ARD7J_LrIVf9idqDPG0s4KDUw05NAhp73KRe_jYbmg06J2ZxoiaDB36H5JsMgog92II1Hyap4H4PGuWYY8nRUQwSJtG320SvkhC7JOjFVBbYiWki7okKCvFh4tmztdP-kSh1HgKM9TeAmHXIj2UOzQSu-cYwpFPLP1cEXcKHfoRkYKSuX8lJSE2pxBehqH7qyYsnUdPXm2KVVv_s25tl9XWRUBxxz3P-wxUpGjVN5wkmxiPHybp3FETsPm8S4WuDcfvrIYZ3U_W89i1-HT5OYMifXXDMv9mGt98iERSS7gjlU3v_0JNeglZDyiZtBh59Kvq34dUv9oVvyKkqwVY1AgcaCdm5m4_1m4fl7ZidFoT6uARe8QTVJyzWpcfxt-oHdtAh1TsIurY2ojz"
+  "signature": "w0GYzR82dV3GxYPORztaREiOl-znth8AJ8Wp1NgokS98Nqke89_5SvXKhrmU1c-U2G7KNUpsR6JTOku27qBgmC2peX4jQkpBIuVvRu5ldO1XYaAzM8L1uYW307BWq6DZt2u9VQz5RlBSHuoEgvsmX-8OilMpgfKwuCpAuGcUyjfpS5e4-NNO_FFYbg4rHt4fQ7jnOZjCl1ePvnMjjhJF2aXiz_Y45ZYQ4L9ead_dZpgL0QJQTmoTAhkSbUQSnwkQnezqJUn5U4wd9QOZI6wzjkxjGHV-qJVw3lowAbMxZx8vFOStm7oJtWzZEWLS716-3cXm85-RGvW_Gxh52cLud8yH9arXFJWFCs1UHOEpX4SCXe_-hJUHkrEG37PJCtJv9CE2aDosM6Mg4G-lEDeTfpD8taDBzL8XqLNl_Ib1WYgsxNpesTUzlGdGX5P7Qq6epVncD4MkGvh-0VAXRemL3U3Jk2i6oGzS-e3EQKZ5gTxWq3wuVEBu2ba9NepYrbvm"
 }
