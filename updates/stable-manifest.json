@@ -3,13 +3,13 @@
     "schema": 1,
     "product": "SBD_SUITE",
     "channel": "stable",
-    "published_at": 1797072209,
-    "expires_at": 1828608209,
+    "published_at": 1797073409,
+    "expires_at": 1828609409,
     "versions": {
       "rip": "4.0.13",
       "color_sep": "2.3.11"
     },
-    "release_notes": "Screen Film Errno 22 Fix and Performance Improvements",
+    "release_notes": "SBD Suite update 4.0.13",
     "installer": {
       "filename": "SBD_SUITE_SETUP_4_0_13.exe",
       "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v4.0.13/SBD_SUITE_SETUP_4_0_13.exe",
@@ -17,5 +17,5 @@
       "size": 230619937
     }
   },
-  "signature": "h8YmktvfnV-1mwIgvN9z9cMCmXCbzxBAYa3nfWO2KeDlRQESLYVFEsfgTvODMG3tdO9GqIYcsDuOgcJAMaUufd2WJX1VXvWmiAW77ApRFkqM5jr5oKwOBGcYpuRlE5B0YUHsYeBOjphuStiJpqAYxmyJAi_3UUFNtLoZ-CwKlrT2xFYQECSm7glnrgQMBJqEjEKyhEE4PMrmLJwUT_ROcouXeuQ4dNRVanuBeau6IfpxxUWNjVPy6b3qiRUsqIFyiQZvVyobx8I-C4aiGS1viXAvn3ksPKOHBR1J16XZlUd1g_GbgXxLxaaDQqK_p2fp86t3GpuY8J3jytVoHGtmQ6AORXj6glH2Yl8CupdtUQiaf3DmlQaTy7p6OvQr9GUKMk0EGjJSt-fMmuTNluvSuA7P4YxqVB-BAymqQ81kRzTcjQEstxPjG9s8GWcafXm0X7wPzytgsfjHuKMFfjhp-2k1s7HPIWjksuRjqoSPVBNMpwcMI-uFD7GZ0aw7gFRT"
+  "signature": "UKWvaXU6cou7aL2fzwJEcQ4mzUEOtGyL72jkFSpuC4j1uFcA4reGW4s5U_Tv0BuA3r1LDF1WHX9uRsf-20NRijTXzUZkIPBCgDULyJpJ341btXz3fjZ625_yT6705Jn-ymNnlqTmBnHDGCfpwLBOmxh1E7UU7977-6tLFedLm2guwgsu3KI_DR2eziI0t4T1UX5Xq_84acO49j5Orag-CbuOiav2WRPP9dcQqbixUr4TAHMD6455it-pDowF5F2jPAuEygXaQORFras63GzBUcfaGF2IBnakusFdmClSxSGcOs6w_QLtLb9f7W8Wn6yuTARnhoLgTBrpVaYvKbLbrWPJU6AlDwmIF5qT160ieWV0HK_qYeyty_WlyLYmOX7hr42y_GcZLzYJvsdjc7O8CywPGz9_lmCb1Pu7f-clCmoyQABpXLEyc3diYcQ7HyP3ZRWikNuu0Eyg5kMNeTDqb15ZySIipucBto7NuryihBYQFb50W-U5we9To3tSBuka"
 }
