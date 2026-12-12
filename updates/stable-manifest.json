@@ -3,19 +3,19 @@
     "schema": 1,
     "product": "SBD_SUITE",
     "channel": "stable",
-    "published_at": 1797064704,
-    "expires_at": 1828600704,
+    "published_at": 1797072209,
+    "expires_at": 1828608209,
     "versions": {
-      "rip": "4.0.11",
-      "color_sep": "2.3.10"
+      "rip": "4.0.13",
+      "color_sep": "2.3.11"
     },
-    "release_notes": "Python 3.10 Contact Module and Build Fix",
+    "release_notes": "Screen Film Errno 22 Fix and Performance Improvements",
     "installer": {
-      "filename": "SBD_SUITE_SETUP_4_0_11.exe",
-      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v4.0.11/SBD_SUITE_SETUP_4_0_11.exe",
-      "sha256": "d740850d05f55fc5d3c78a0c28b10de37f76d3e80750c94066cd642c6ce25f8a",
-      "size": 230630550
+      "filename": "SBD_SUITE_SETUP_4_0_13.exe",
+      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v4.0.13/SBD_SUITE_SETUP_4_0_13.exe",
+      "sha256": "71dedacbb175a9a1bb6244cb480374a6b7d8785d0f813c6c3f8f3af93611ac76",
+      "size": 230619937
     }
   },
-  "signature": "w0GYzR82dV3GxYPORztaREiOl-znth8AJ8Wp1NgokS98Nqke89_5SvXKhrmU1c-U2G7KNUpsR6JTOku27qBgmC2peX4jQkpBIuVvRu5ldO1XYaAzM8L1uYW307BWq6DZt2u9VQz5RlBSHuoEgvsmX-8OilMpgfKwuCpAuGcUyjfpS5e4-NNO_FFYbg4rHt4fQ7jnOZjCl1ePvnMjjhJF2aXiz_Y45ZYQ4L9ead_dZpgL0QJQTmoTAhkSbUQSnwkQnezqJUn5U4wd9QOZI6wzjkxjGHV-qJVw3lowAbMxZx8vFOStm7oJtWzZEWLS716-3cXm85-RGvW_Gxh52cLud8yH9arXFJWFCs1UHOEpX4SCXe_-hJUHkrEG37PJCtJv9CE2aDosM6Mg4G-lEDeTfpD8taDBzL8XqLNl_Ib1WYgsxNpesTUzlGdGX5P7Qq6epVncD4MkGvh-0VAXRemL3U3Jk2i6oGzS-e3EQKZ5gTxWq3wuVEBu2ba9NepYrbvm"
+  "signature": "h8YmktvfnV-1mwIgvN9z9cMCmXCbzxBAYa3nfWO2KeDlRQESLYVFEsfgTvODMG3tdO9GqIYcsDuOgcJAMaUufd2WJX1VXvWmiAW77ApRFkqM5jr5oKwOBGcYpuRlE5B0YUHsYeBOjphuStiJpqAYxmyJAi_3UUFNtLoZ-CwKlrT2xFYQECSm7glnrgQMBJqEjEKyhEE4PMrmLJwUT_ROcouXeuQ4dNRVanuBeau6IfpxxUWNjVPy6b3qiRUsqIFyiQZvVyobx8I-C4aiGS1viXAvn3ksPKOHBR1J16XZlUd1g_GbgXxLxaaDQqK_p2fp86t3GpuY8J3jytVoHGtmQ6AORXj6glH2Yl8CupdtUQiaf3DmlQaTy7p6OvQr9GUKMk0EGjJSt-fMmuTNluvSuA7P4YxqVB-BAymqQ81kRzTcjQEstxPjG9s8GWcafXm0X7wPzytgsfjHuKMFfjhp-2k1s7HPIWjksuRjqoSPVBNMpwcMI-uFD7GZ0aw7gFRT"
 }
