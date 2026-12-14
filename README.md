@@ -1,3 +1,7 @@
+[বাংলা সংস্করণ পড়ুন](README_BANGLA.md) · [বাংলা README খুলুন](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README_BANGLA.md)
+
+---
+
 # SBD SUITE
 ## Screen-Printing Prepress, Color Separation & Screen-Film RIP
 
