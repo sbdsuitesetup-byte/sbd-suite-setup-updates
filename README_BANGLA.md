@@ -1,4 +1,8 @@
 [Read this page in English](README.md) · [View English README](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README.md)
+## 5.0.4 Release প্রস্তুতি
+
+SBD RIP PRINT ও SBD COLOR SEP-এর Source/Build এখন **5.0.4** সংস্করণের জন্য প্রস্তুত করা হচ্ছে। এতে নতুন Owner-only Activation Key Generator এবং পুরোনো বৈধ License Key-এর backward-compatible verification অন্তর্ভুক্ত। নতুন Windows Installer, Signed Update Manifest ও Physical Printer Validation এখনও প্রকাশ করা হয়নি। সেগুলো সম্পন্ন না হওয়া পর্যন্ত সর্বশেষ Signed Stable Update হলো বিদ্যমান 5.0.3 package। Source Code update-কে Customer Download হিসেবে ধরবেন না।
+
 
 ---
 

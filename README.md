@@ -1,4 +1,8 @@
 [বাংলা সংস্করণ পড়ুন](README_BANGLA.md) · [বাংলা README খুলুন](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README_BANGLA.md)
+## 5.0.4 release preparation
+
+SBD RIP PRINT and SBD COLOR SEP source/build work is being prepared for version **5.0.4**, including an updated owner-only activation-key generator and backward-compatible license verification. The new Windows installer, signed update manifest, and physical-device validation have **not** been published yet. Until those steps are complete, the latest signed stable update remains the existing 5.0.3 package. Do not treat a source-code update as a customer download.
+
 
 ---
 
