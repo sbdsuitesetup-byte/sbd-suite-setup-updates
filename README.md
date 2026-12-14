@@ -10,7 +10,7 @@
 SBD SUITE is a desktop prepress software suite for screen-printing businesses, film-positive production teams and prepress operators. It brings two applications into one workflow:
 
 - **SBD COLOR SEP** — color separation, process and Spot Color channels, and optional additional ink channels.
-- **SBD RIP PRIN** — artwork RIP processing, halftone controls, separate film plates, and production output workflows.
+- **SBD RIP PRINT** — artwork RIP processing, halftone controls, separate film plates, and production output workflows.
 
 > **What this repository is:** This is the public product-information and software-update repository. It is not the private source-code repository. A repository clone or source archive is not a customer installer. Use only official installer and update links published by SBD.
 
@@ -37,7 +37,7 @@ Documented workflows and tools include:
 
 **Channel note:** The documented physical Spot Ink output engine is limited to 20 printable channels. Indexed Color, palette and dither tools are Photoshop-style workflows; they are not Adobe Photoshop and are not claimed to reproduce Adobe's algorithms pixel-for-pixel.
 
-### SBD RIP PRIN — Screen-Film RIP
+### SBD RIP PRINT — Screen-Film RIP
 
 Prepare screen-film artwork with control over page size, plates and screening.
 
@@ -173,7 +173,7 @@ Never post activation keys, private artwork, customer data, Machine IDs, private
 ## Product and ownership
 
 **Product:** SBD SUITE  
-**Applications:** SBD COLOR SEP + SBD RIP PRIN  
+**Applications:** SBD COLOR SEP + SBD RIP PRINT  
 **Copyright:** Copyright (c) 2026 Md. Shahidul Islam. All Rights Reserved.  
 **Software model:** Proprietary software. All Rights Reserved.
 

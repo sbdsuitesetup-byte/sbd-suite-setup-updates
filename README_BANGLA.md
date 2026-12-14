@@ -10,7 +10,7 @@
 SBD SUITE হলো Screen Printing ব্যবসা, Film Positive Production এবং Prepress Operator-দের জন্য তৈরি একটি Desktop Software Suite। এতে দুটি প্রধান Application রয়েছে:
 
 - **SBD COLOR SEP** — Artwork Color Separation, Process CMYK, Spot Color এবং প্রয়োজনীয় অতিরিক্ত Ink Channel তৈরি ও Preview।
-- **SBD RIP PRIN** — Illustrator/PDF Artwork RIP Processing, Halftone Control, আলাদা Film Plate এবং Production Output Workflow।
+- **SBD RIP PRINT** — Illustrator/PDF Artwork RIP Processing, Halftone Control, আলাদা Film Plate এবং Production Output Workflow।
 
 > **এই GitHub Repository সম্পর্কে:** এটি SBD SUITE-এর Public Product Information ও Software Update Repository। এটি Private Source Code Repository নয়। GitHub-এর ZIP/Source Archive কোনো Customer Installer নয়। সফটওয়্যার ইনস্টল করতে শুধুমাত্র SBD-এর Official Installer ও Update Package ব্যবহার করুন।
 
@@ -37,7 +37,7 @@ Screen Printing-এর জন্য Artwork-এর রঙ আলাদা Channe
 
 ---
 
-## ২. SBD RIP PRIN — Screen-Film RIP
+## ২. SBD RIP PRINT — Screen-Film RIP
 
 Film Positive Production-এর জন্য Artwork, Page Size, Color Plate ও Halftone নিয়ন্ত্রণের Workflow।
 
@@ -226,7 +226,7 @@ Public Issue-এ Activation Key, Private Artwork, Customer Data, Machine ID, Pri
 ## Product ও Ownership
 
 **Product:** SBD SUITE  
-**Applications:** SBD COLOR SEP + SBD RIP PRIN  
+**Applications:** SBD COLOR SEP + SBD RIP PRINT  
 **Copyright:** Copyright (c) 2026 Md. Shahidul Islam. All Rights Reserved.  
 **Software Model:** Proprietary Software. All Rights Reserved.
 
