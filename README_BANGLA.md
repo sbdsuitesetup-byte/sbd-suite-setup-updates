@@ -1,3 +1,7 @@
+[Read this page in English](README.md) · [View English README](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README.md)
+
+---
+
 # SBD SUITE
 ## Screen Printing Prepress, Color Separation ও Screen-Film RIP Software
 
