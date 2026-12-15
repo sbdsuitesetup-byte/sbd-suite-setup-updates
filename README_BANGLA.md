@@ -1,8 +1,32 @@
 [Read this page in English](README.md) · [View English README](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README.md)
-## 5.0.4 Release প্রস্তুতি
 
-SBD RIP PRINT ও SBD COLOR SEP-এর Source/Build এখন **5.0.4** সংস্করণের জন্য প্রস্তুত করা হচ্ছে। এতে নতুন Owner-only Activation Key Generator এবং পুরোনো বৈধ License Key-এর backward-compatible verification অন্তর্ভুক্ত। নতুন Windows Installer, Signed Update Manifest ও Physical Printer Validation এখনও প্রকাশ করা হয়নি। সেগুলো সম্পন্ন না হওয়া পর্যন্ত সর্বশেষ Signed Stable Update হলো বিদ্যমান 5.0.3 package। Source Code update-কে Customer Download হিসেবে ধরবেন না।
+## 5.0.5 Source Update — Release প্রস্তুতির বর্তমান অবস্থা (১৫ ডিসেম্বর ২০২৬)
 
+## 5.0.5 Source Update — Release প্রস্তুতির বর্তমান অবস্থা (১৫ ডিসেম্বর ২০২৬)
+
+SBD SUITE 5.0.5-এর Source Update Private Source Repository-এর `main` Branch-এ Merge হয়েছে (Merge Commit: `526d8f4`)। এটি **Source Code Update; Customer Release নয়**।
+
+### যেসব পরীক্ষা সফল হয়েছে
+- Windows x64 / Python 3.10 Validation Workflow সফল হয়েছে।
+- Application ও Owner License Manager Source Compile হয়েছে।
+- Shared License-এর Focused Regression Test পাস করেছে।
+- Standalone Owner License Manager EXE তৈরি ও GitHub Actions-এ Upload হয়েছে।
+- RSA-3072 Public Verification Record যাচাই করা হয়েছে। Key ID: `sbd-suite-5-0-5-primary`; Product ID: `OUTPUT_RIP_PRO_4`।
+
+### যেগুলো এখনো Release হয়নি
+- Customer-এর জন্য Combined Installer `SBD_SUITE_SETUP_5_0_5.exe` এখনো এই Release-এর জন্য Build ও Validate করা হয়নি।
+- এই Public Repository-তে 5.0.5 Installer Asset বা 5.0.5 Signed Stable Update Manifest প্রকাশ করা হয়নি।
+- Windows-এ সম্পূর্ণ Install/Upgrade Acceptance, macOS DMG Validation এবং বাস্তব Printer/Film Output Test এখনো বাকি।
+
+### বর্তমানে Customer Download
+সর্বশেষ প্রকাশিত Stable Installer হলো **SBD SUITE 5.0.3**। Official Release Asset এখান থেকে নিন: [SBD_SUITE_SETUP_5_0_3.exe ডাউনলোড](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v5.0.3/SBD_SUITE_SETUP_5_0_3.exe)।
+
+স্বাক্ষরিত `updates/stable-manifest.json` বর্তমানে 5.0.3 Stable Package-এর তথ্য বহন করছে। `updates/latest.json` আলাদা একটি স্বাক্ষরিত Legacy Manifest, যেখানে RIP 4.0.13 / COLOR SEP 2.3.11-এর তথ্য আছে। **Owner-only Update Signing Key দিয়ে নতুন বৈধ Signature তৈরি না করে এই দুই JSON ফাইল হাতে Edit করবেন না; Version, Hash বা Signature পরিবর্তন করবেন না।**
+
+### 5.0.5 License পরিবর্তন
+5.0.5-এ Owner-generated RSA-3072 Public Verifier Record `SBD_LICENSE_ISSUER_PUBLIC.json` ব্যবহার হয় (Key ID: `sbd-suite-5-0-5-primary`)। 5.0.5 Verifier-এ **Full Replacement Key Policy** কার্যকর: আগের Verifier Key দিয়ে তৈরি Activation Key নতুন 5.0.5 Build-এ গ্রহণ করা হবে না। 5.0.5 প্রকাশের পর পুরোনো Customer-দের নতুন Application-এ দেখানো Hardware ID অনুযায়ী নতুন Activation Key দিতে হবে। Private Signing PEM, Update-Signing Private Key, Gmail OAuth Credentials/Token, Customer Activation Key এবং Owner History কখনো Public Repository-তে Upload করবেন না।
+
+নিরাপদে 5.0.5 প্রকাশের আগে প্রকৃত Installer Build ও Test করতে হবে; Windows Install/Upgrade এবং Activation পরীক্ষা, প্রতিনিধি Printer/Film Output যাচাই, সঠিক Installer-টি `v5.0.5` Release Asset হিসেবে Upload, তারপর সেই একই Installer থেকে SHA-256 নিয়ে Owner-only Update Signing Key দিয়ে নতুন Signed Stable Manifest তৈরি ও Publish করতে হবে। Source ZIP কখনো Customer Installer নয়।
 
 ---
 
@@ -14,7 +38,7 @@ SBD RIP PRINT ও SBD COLOR SEP-এর Source/Build এখন **5.0.4** সং�
 SBD SUITE হলো Screen Printing ব্যবসা, Film Positive Production এবং Prepress Operator-দের জন্য তৈরি একটি Desktop Software Suite। এতে দুটি প্রধান Application রয়েছে:
 
 - **SBD COLOR SEP** — Artwork Color Separation, Process CMYK, Spot Color এবং প্রয়োজনীয় অতিরিক্ত Ink Channel তৈরি ও Preview।
-- **SBD RIP PRINT** — Illustrator/PDF Artwork RIP Processing, Halftone Control, আলাদা Film Plate এবং Production Output Workflow।
+- **SBD RIP PRINTT** — Illustrator/PDF Artwork RIP Processing, Halftone Control, আলাদা Film Plate এবং Production Output Workflow।
 
 > **এই GitHub Repository সম্পর্কে:** এটি SBD SUITE-এর Public Product Information ও Software Update Repository। এটি Private Source Code Repository নয়। GitHub-এর ZIP/Source Archive কোনো Customer Installer নয়। সফটওয়্যার ইনস্টল করতে শুধুমাত্র SBD-এর Official Installer ও Update Package ব্যবহার করুন।
 
@@ -41,7 +65,7 @@ Screen Printing-এর জন্য Artwork-এর রঙ আলাদা Channe
 
 ---
 
-## ২. SBD RIP PRINT — Screen-Film RIP
+## ২. SBD RIP PRINTT — Screen-Film RIP
 
 Film Positive Production-এর জন্য Artwork, Page Size, Color Plate ও Halftone নিয়ন্ত্রণের Workflow।
 
@@ -125,7 +149,7 @@ Production Job পরিচালনার জন্য ডকুমেন্ট
 
 ### Sample D — Vector Text + Raster Photo
 
-1. সমর্থিত PDF/AI Artwork RIP PRIN-এ খুলুন।
+1. সমর্থিত PDF/AI Artwork RIP PRINT-এ খুলুন।
 2. Artboard/Page Boundary ও Physical Size পরীক্ষা করুন।
 3. Solid-Vector এবং Halftone Preview দেখুন।
 4. LPI, Angle, Dot Shape ও Dot Size প্রয়োজন অনুযায়ী ঠিক করুন।
@@ -186,7 +210,7 @@ TIFF Handoff সব Vendor-Specific TIFF Format Convert করে না। Rece
 Software Demonstration, Trial Availability, বর্তমান মূল্য, License, Installation Assistance অথবা Printer Compatibility সম্পর্কে জানতে SBD Team-এর সঙ্গে যোগাযোগ করুন।
 
 - **Email:** [sbdsuitesetup@gmail.com](mailto:sbdsuitesetup@gmail.com)
-- **WhatsApp:** [+880 1989-125405](https://wa.me/8801989124505)
+- **WhatsApp:** [+880 1989-124505](https://wa.me/8801989124505)
 
 Compatibility সম্পর্কে জানতে আপনার Operating System, Exact Printer Model, Driver, Ink/Media এবং কী ধরনের Artwork Process করতে চান তা জানান।
 
@@ -202,7 +226,7 @@ Compatibility সম্পর্কে জানতে আপনার Operating
 
 1. COLOR SEP Workspace এবং Separation Mode।
 2. Spot Color, Gray Ink ও Lite White Channel Preview।
-3. RIP PRIN Workspace, Artwork Dimension ও DPI।
+3. RIP PRINT Workspace, Artwork Dimension ও DPI।
 4. পৃথক CMYK এবং Spot Film-Plate Preview।
 5. একই Artwork-এ Halftone ও Solid-Vector Preview।
 6. Production Manager Job Queue, Nest/Tile ও Preflight।
@@ -216,7 +240,7 @@ Compatibility সম্পর্কে জানতে আপনার Operating
 
 সমস্যা জানাতে নিচের তথ্য দিন:
 
-- SBD SUITE Version ও কোন Application (COLOR SEP/RIP PRIN)।
+- SBD SUITE Version ও কোন Application (COLOR SEP/RIP PRINT)।
 - Windows/macOS Version।
 - প্রযোজ্য হলে Exact Printer Model, Driver, Connection, Ink ও Media।
 - Artwork Format এবং শেয়ার করার অনুমতিপ্রাপ্ত ছোট Sample।
@@ -230,7 +254,7 @@ Public Issue-এ Activation Key, Private Artwork, Customer Data, Machine ID, Pri
 ## Product ও Ownership
 
 **Product:** SBD SUITE  
-**Applications:** SBD COLOR SEP + SBD RIP PRINT  
+**Applications:** SBD COLOR SEP + SBD RIP PRINTT  
 **Copyright:** Copyright (c) 2026 Md. Shahidul Islam. All Rights Reserved.  
 **Software Model:** Proprietary Software. All Rights Reserved.
 
