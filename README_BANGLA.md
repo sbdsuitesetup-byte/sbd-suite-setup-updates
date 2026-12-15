@@ -2,8 +2,6 @@
 
 ## 5.0.5 Source Update — Release প্রস্তুতির বর্তমান অবস্থা (১৫ ডিসেম্বর ২০২৬)
 
-## 5.0.5 Source Update — Release প্রস্তুতির বর্তমান অবস্থা (১৫ ডিসেম্বর ২০২৬)
-
 SBD SUITE 5.0.5-এর Source Update Private Source Repository-এর `main` Branch-এ Merge হয়েছে (Merge Commit: `526d8f4`)। এটি **Source Code Update; Customer Release নয়**।
 
 ### যেসব পরীক্ষা সফল হয়েছে
