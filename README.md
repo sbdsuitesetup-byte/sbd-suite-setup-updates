@@ -1,8 +1,32 @@
 [বাংলা সংস্করণ পড়ুন](README_BANGLA.md) · [বাংলা README খুলুন](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/blob/main/README_BANGLA.md)
-## 5.0.4 release preparation
 
-SBD RIP PRINT and SBD COLOR SEP source/build work is being prepared for version **5.0.4**, including an updated owner-only activation-key generator and backward-compatible license verification. The new Windows installer, signed update manifest, and physical-device validation have **not** been published yet. Until those steps are complete, the latest signed stable update remains the existing 5.0.3 package. Do not treat a source-code update as a customer download.
+## 5.0.5 source update — release preparation status (15 December 2026)
 
+## 5.0.5 source update — release preparation status (15 December 2026)
+
+The SBD SUITE 5.0.5 source update has been merged into the private source repository's `main` branch (merge commit `526d8f4`). This is a source-code milestone, **not a customer release**.
+
+### What has been verified
+- The Windows x64 / Python 3.10 validation workflow completed successfully.
+- Application and Owner License Manager source compilation completed.
+- Focused shared-license regression tests passed.
+- The standalone Owner License Manager EXE was built and uploaded by the workflow.
+- The public RSA-3072 verification record was checked in the private source branch. Key ID: `sbd-suite-5-0-5-primary`; product ID: `OUTPUT_RIP_PRO_4`.
+
+### What is not released yet
+- The combined customer installer `SBD_SUITE_SETUP_5_0_5.exe` has **not** been built and validated for this release.
+- No 5.0.5 customer installer asset or 5.0.5 signed stable update manifest has been published here.
+- Full Windows installation/upgrade acceptance, macOS DMG validation, and physical printer/film output acceptance are still outstanding.
+
+### Current customer download
+The latest published stable installer remains **SBD SUITE 5.0.3**. Use the official Release asset: [Download SBD_SUITE_SETUP_5_0_3.exe](https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v5.0.3/SBD_SUITE_SETUP_5_0_3.exe).
+
+The signed `updates/stable-manifest.json` currently describes that 5.0.3 stable package. `updates/latest.json` is a separately signed legacy manifest containing RIP 4.0.13 / COLOR SEP 2.3.11 metadata. **Do not edit either signed JSON file by hand or change its version/hash without generating a valid new signature with the owner-only update-signing key.**
+
+### 5.0.5 licensing change
+Version 5.0.5 uses the owner-generated RSA-3072 public verifier record `SBD_LICENSE_ISSUER_PUBLIC.json` (key ID `sbd-suite-5-0-5-primary`). The 5.0.5 verifier follows a **full-replacement key policy**: activation keys made for older verifier keys are not accepted by the new 5.0.5 build. Existing customers will need a replacement key for the Hardware ID shown by the 5.0.5 application after that version is released. The private signing PEM, update-signing private key, Gmail OAuth credentials/tokens, issued customer keys and owner history must remain private and must never be uploaded here.
+
+To publish 5.0.5 safely, first build and test the actual installer, test installation and upgrade plus activation on Windows, check representative printer/film output, upload the exact installer as the `v5.0.5` Release asset, then generate and publish a newly signed stable manifest from that exact installer. A source ZIP is never a customer installer.
 
 ---
 
@@ -14,7 +38,7 @@ SBD RIP PRINT and SBD COLOR SEP source/build work is being prepared for version 
 SBD SUITE is a desktop prepress software suite for screen-printing businesses, film-positive production teams and prepress operators. It brings two applications into one workflow:
 
 - **SBD COLOR SEP** — color separation, process and Spot Color channels, and optional additional ink channels.
-- **SBD RIP PRINT** — artwork RIP processing, halftone controls, separate film plates, and production output workflows.
+- **SBD RIP PRINTT** — artwork RIP processing, halftone controls, separate film plates, and production output workflows.
 
 > **What this repository is:** This is the public product-information and software-update repository. It is not the private source-code repository. A repository clone or source archive is not a customer installer. Use only official installer and update links published by SBD.
 
@@ -41,7 +65,7 @@ Documented workflows and tools include:
 
 **Channel note:** The documented physical Spot Ink output engine is limited to 20 printable channels. Indexed Color, palette and dither tools are Photoshop-style workflows; they are not Adobe Photoshop and are not claimed to reproduce Adobe's algorithms pixel-for-pixel.
 
-### SBD RIP PRINT — Screen-Film RIP
+### SBD RIP PRINTT — Screen-Film RIP
 
 Prepare screen-film artwork with control over page size, plates and screening.
 
@@ -94,7 +118,7 @@ These are example evaluation workflows, not claims that the example files or phy
 1. **Photographic print:** Open a photo in COLOR SEP, select an appropriate Photo/Multi-Ink workflow, review the channel previews, and enable Gray or Lite White only when needed.
 2. **Two- or three-color logo:** Use a suitable Spot or Vector Style workflow, pick the required inks, and inspect each independent Spot channel.
 3. **CMYK plus a brand Spot:** Select the required process-color and named Spot plates, then inspect each plate before output.
-4. **Vector text plus raster photo:** Open supported PDF/AI artwork in RIP PRIN, check the page boundary, inspect the solid-vector and halftone previews, and review the selected plates.
+4. **Vector text plus raster photo:** Open supported PDF/AI artwork in RIP PRINT, check the page boundary, inspect the solid-vector and halftone previews, and review the selected plates.
 5. **Solid black artwork:** Use the intended K-only solid workflow for one-color solid black content; inspect the output and confirm unwanted channels are disabled.
 6. **External RIP handoff:** Prepare a TIFF package and verify dimensions, DPI, polarity, compression, byte order and plate naming in the receiving RIP.
 
@@ -135,7 +159,7 @@ TIFF handoff does not convert every vendor-specific TIFF format. Confirm the rec
 For a software demonstration, trial availability, current pricing, licensing, installation assistance or a printer-compatibility discussion, contact the SBD team:
 
 - **Email:** [sbdsuitesetup@gmail.com](mailto:sbdsuitesetup@gmail.com)
-- **WhatsApp:** [+880 1989-125405](https://wa.me/8801989124505)
+- **WhatsApp:** [+880 1989-124505](https://wa.me/8801989124505)
 
 When requesting compatibility guidance, include your operating system, exact printer model, driver, ink/media and the type of artwork you need to process.
 
@@ -149,7 +173,7 @@ Genuine SBD SUITE screenshots and recordings should be added here after capture 
 
 1. COLOR SEP workspace and separation-mode controls.
 2. Spot Color, Gray Ink and Lite White channel previews.
-3. RIP PRIN workspace showing artwork dimensions and DPI.
+3. RIP PRINT workspace showing artwork dimensions and DPI.
 4. Separate CMYK and Spot film-plate previews.
 5. Halftone and solid-vector preview using the same artwork.
 6. Production Manager job queue, nest/tile and preflight views.
@@ -163,7 +187,7 @@ Use only SBD application screenshots and artwork/prints you have permission to p
 
 To help investigate an issue, provide:
 
-- SBD SUITE version and affected application (COLOR SEP or RIP PRIN).
+- SBD SUITE version and affected application (COLOR SEP or RIP PRINT).
 - Windows/macOS version.
 - Exact printer model, driver, connection, ink and media, when relevant.
 - Artwork format and a minimal sample you are allowed to share.
@@ -177,7 +201,7 @@ Never post activation keys, private artwork, customer data, Machine IDs, private
 ## Product and ownership
 
 **Product:** SBD SUITE  
-**Applications:** SBD COLOR SEP + SBD RIP PRINT  
+**Applications:** SBD COLOR SEP + SBD RIP PRINTT  
 **Copyright:** Copyright (c) 2026 Md. Shahidul Islam. All Rights Reserved.  
 **Software model:** Proprietary software. All Rights Reserved.
 
