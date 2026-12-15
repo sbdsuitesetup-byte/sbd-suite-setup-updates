@@ -3,19 +3,19 @@
     "schema": 1,
     "product": "SBD_SUITE",
     "channel": "stable",
-    "published_at": 1797242816,
-    "expires_at": 1828778816,
+    "published_at": 1797325260,
+    "expires_at": 1828861260,
     "versions": {
-      "rip": "5.0.3",
-      "color_sep": "5.0.3"
+      "rip": "5.0.5",
+      "color_sep": "5.0.5"
     },
-    "release_notes": "SBD Suite update 5.0.3",
+    "release_notes": "SBD SUITE 5.0.5 initial update-system release",
     "installer": {
-      "filename": "SBD_SUITE_SETUP_5_0_3.exe",
-      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v5.0.3/SBD_SUITE_SETUP_5_0_3.exe",
-      "sha256": "4a35260bd62c867501f82af6050a4556be1e9809f832e7165797ab0c7c82063f",
-      "size": 236358459
+      "filename": "SBD_SUITE_SETUP_5_0_5.exe",
+      "url": "https://github.com/sbdsuitesetup-byte/sbd-suite-setup-updates/releases/download/v5.0.5/SBD_SUITE_SETUP_5_0_5.exe",
+      "sha256": "377d80192c846a450efe39e380363ae32e67acf7a80b57ab1f8826cf0823ce71",
+      "size": 236663428
     }
   },
-  "signature": "WbuO3kj7LEHhAqXXXppOEPslzOQsbFUScNM3HUkUyPF3iS_He1_zO5rVFzz4lfbHfhTrp-36BVeM2V81GmvQjyjUFI5InkyGdxnTULa1efabSHE-mjkEpgla1Y7h8ZHPJZEIEBK7_YVkF1YBlV6_ukNKM6FflstYh1hZnH9nrmPRIglqPt9SilGd7ZzGOtYNlS9k-P31DiPcKVParPxgW_BU6t8eUfBFBk7bRGrYOne8ki5mORZEu7FGbGR5rkuinj5qn77Cd3UPj2dm77CKmng7StiAEVyxz_mjNX_WoGhfCGyfneEe9Ua6LIMvy1srVnwIhNcotrH0PgKQZex6Kb4sBIjUj4rHxP6iyQ9X6XBt5u12WXRTF66Mt21Bul2b5UJ9hsBAuHuO4TibgUbfBJFRNOhEIYUPn0_jfJBHiUbkT7kvFmsVjDsQQzCXwG3DDAGWi1RVK9B5QhBJQloQUImtRwHQA9EWZ3DNmO-LQuLzhg2vXfL7G0asoKlDcTRY"
+  "signature": "UdcOa7ZZMhSeNjM4mTk7tmegAX13cvY2d1ACEAdRMtZ11sqE0mz-PIzObT_VCfk91q_8M5d48D2ETWpKFVj222Y1r_k0jnadGZRBeEOayMXAPgHiIXR6GPWe70ApdT5VHTjOK68VrtNOolXuM1ZaH2tnq217hHfKHsORni1xqWldI0B2lUcUv0CwSmsAJHzWv8CkvQ2JK6SDz7nb8MfVjj0Mjza-19CUQrONREQ490jfLeEYtYBvaftA7eBggqNM1b54gF2Ud8KgYPsiy4rZTaKyrkgvJeSLJ3qkkG__eQNmaRkla4zzNG_o0qgNy-hnsA-IJ0H9pv--f--jEwdBhRZX2zklIO3u3nqEn1Fq52tBjzFRZILRoXozFi3WP2RT3CE8ZHcPUzfU6zmOaDgIpQ6AmN6zh72Zpu-5ylRfIE8wKv7ogNXN6DjXx54kMayXueamVDB7EIpLnZzryfETFIqtJTJnCvoEsVkvQljxw_hD90vlFyyRP27Qec2dhFdy"
 }
