@@ -2,8 +2,6 @@
 
 ## 5.0.5 source update — release preparation status (15 December 2026)
 
-## 5.0.5 source update — release preparation status (15 December 2026)
-
 The SBD SUITE 5.0.5 source update has been merged into the private source repository's `main` branch (merge commit `526d8f4`). This is a source-code milestone, **not a customer release**.
 
 ### What has been verified
